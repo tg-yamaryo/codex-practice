@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>社内AI勉強会 | 告知ページ</title>
+    <style>
+      :root {
+        --bg: #f4f8ff;
+        --card: rgba(255, 255, 255, 0.9);
+        --text-main: #1f2a44;
+        --text-sub: #5f6f92;
+        --accent: #5b8cff;
+        --border: rgba(91, 140, 255, 0.18);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 32px 16px;
+        font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        background:
+          radial-gradient(circle at 10% 20%, rgba(91, 140, 255, 0.18), transparent 40%),
+          radial-gradient(circle at 90% 80%, rgba(123, 97, 255, 0.15), transparent 35%),
+          var(--bg);
+        color: var(--text-main);
+      }
+
+      .event-card {
+        width: min(920px, 100%);
+        border-radius: 28px;
+        overflow: hidden;
+        background: var(--card);
+        border: 1px solid var(--border);
+        box-shadow: 0 24px 60px rgba(31, 42, 68, 0.16);
+        backdrop-filter: blur(8px);
+      }
+
+      .hero-image {
+        width: 100%;
+        height: clamp(260px, 45vw, 430px);
+        object-fit: cover;
+        display: block;
+      }
+
+      .event-details {
+        padding: clamp(22px, 4vw, 36px);
+      }
+
+      .event-details h1 {
+        margin: 0 0 18px;
+        font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+        line-height: 1.35;
+        letter-spacing: 0.02em;
+      }
+
+      .info-grid {
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 12px;
+      }
+
+      .info-item {
+        list-style: none;
+        display: grid;
+        grid-template-columns: 110px 1fr;
+        gap: 14px;
+        align-items: start;
+        background: #ffffff;
+        border: 1px solid rgba(91, 140, 255, 0.12);
+        border-radius: 14px;
+        padding: 12px 14px;
+      }
+
+      .label {
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 0.92rem;
+      }
+
+      .value {
+        margin: 0;
+        color: var(--text-sub);
+        font-weight: 600;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 640px) {
+        .info-item {
+          grid-template-columns: 1fr;
+          gap: 6px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="event-card" aria-label="AI勉強会の告知カード">
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&q=80"
+        alt="AI勉強会をイメージした未来的なデジタルアート"
+      />
+
+      <section class="event-details">
+        <h1>社内AI勉強会 〜生成AIを仕事に活かす実践アイデア〜</h1>
+        <ul class="info-grid" aria-label="開催情報">
+          <li class="info-item">
+            <span class="label">タイトル</span>
+            <p class="value">社内AI勉強会 2026 Spring</p>
+          </li>
+          <li class="info-item">
+            <span class="label">開催日時</span>
+            <p class="value">2026年4月18日（土） 14:00〜16:00</p>
+          </li>
+          <li class="info-item">
+            <span class="label">場所</span>
+            <p class="value">本社 8F クリエイティブラウンジ（オンライン配信あり）</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
